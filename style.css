@@ -1,0 +1,233 @@
+/* =====================
+   Global Styles
+===================== */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #fdfbff);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  color: #333;
+}
+
+/* =====================
+   Header
+===================== */
+header {
+  background: linear-gradient(135deg, #f8b4c8, #e9c6ff);
+  padding: 30px 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+header p {
+  margin-top: 8px;
+  font-size: 16px;
+  color: #555;
+}
+
+/* =====================
+   Buttons
+===================== */
+button {
+  padding: 12px 22px;
+  margin: 10px;
+  background: linear-gradient(135deg, #9f9de4, #bdbbff);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #8c8ae0, #a6a4ff);
+}
+
+.offer-section {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 35px 40px;
+  background: linear-gradient(135deg, #fff0f5, #f3e8ff);
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  border: 2px dashed #c7a7ff;
+  animation: fadeSlide 0.8s ease;
+}
+.offer-section h2 {
+  font-size: 30px;
+  margin-bottom: 18px;
+  color: #7b2cbf;
+}
+.offer-highlight {
+  font-size: 20px;
+  color: #3f37c9;
+  background: #ffffff;
+  padding: 12px 18px;
+  border-radius: 12px;
+  display: inline-block;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+}
+.offer-tagline {
+  margin-top: 15px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #5a189a;
+}
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* =====================
+   Inputs & Textarea
+===================== */
+input, textarea {
+  width: 260px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin: 8px 0;
+  font-family: inherit;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+input:focus, textarea:focus {
+  outline: none;
+  border-color: #6c63ff;
+  box-shadow: 0 0 6px rgba(108,99,255,0.4);
+}
+
+textarea {
+  height: 90px;
+}
+
+/* =====================
+   Cards (Mentors & Feedback)
+===================== */
+.card {
+  background: linear-gradient(135deg, #f9d5e5, #e0c3fc);
+  width: 280px;
+  margin: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* Card Buttons */
+.card button {
+  background: linear-gradient(135deg, #ffb3c6, #ffd6e8);
+  padding: 9px 14px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.card button:hover {
+  background: linear-gradient(135deg, #ff99b8, #ffc1db);
+}
+
+/* =====================
+   Containers
+===================== */
+#feedbackWall,
+#mentorList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 30px;
+}
+
+/* =====================
+   Skills Section
+===================== */
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin: 40px;
+}
+
+.skill-card {
+  width: 260px;
+  height: 160px;
+  background: linear-gradient(135deg, #d0bfff, #ffe5f1);
+  margin: 15px;
+  padding: 25px;
+  border-radius: 18px;
+  cursor: pointer;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+}
+
+.skill-card h2 {
+  margin-bottom: 12px;
+}
+
+/* =====================
+   Booking Box
+===================== */
+.booking-box {
+  background: linear-gradient(135deg, #e0c3fc, #cdb4db);
+  width: 420px;
+  padding: 35px;
+  border-radius: 20px;
+  margin: 80px auto;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+  animation: fadeIn 0.8s ease;
+}
+
+.booking-box input {
+  width: 90%;
+}
+
+.booking-box button {
+  background: linear-gradient(135deg, #6c63ff, #857dff);
+  color: white;
+}
+
+.booking-box button:hover {
+  background: linear-gradient(135deg, #5848d8, #6f66ff);
+}
+
+/* =====================
+   Simple Fade Animation
+===================== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

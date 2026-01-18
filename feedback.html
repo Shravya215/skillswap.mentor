@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SkillSwap Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Feedback Form</h1>
+  <p>Help us improve SkillSwap</p>
+</header>
+
+<form onsubmit="submitFeedback(event)">
+  <input type="text" id="fname" placeholder="Your Name" required><br><br>
+  <input type="email" id="email" placeholder="Email Address" required><br><br>
+  <input type="tel" id="contact" placeholder="Contact Number" required><br><br>
+
+  <textarea id="message" placeholder="Your Feedback" required></textarea><br><br>
+
+  <button type="submit">Submit Feedback</button>
+</form>
+<hr>
+<h2>Submitted Feedback</h2>
+<div id="feedbackList"></div>
+<button type="submit">Submit Feedback</button>
+
+<button type="button" onclick="clearFeedbackForm()">Clear</button>
+
+
+
+
+<script>
+  const feedbacks = JSON.parse(localStorage.getItem("feedbacks")) || [];
+  const container = document.getElementById("feedbackList");
+
+  feedbacks.forEach(f => {
+    container.innerHTML += `
+      <div class="card">
+        <strong>${f.name}</strong><br>
+        Email: ${f.email}<br>
+        Contact: ${f.contact}<br>
+        "${f.message}"<br>
+        <small>${f.date}</small>
+      </div>
+    `;
+  });
+</script>
+
+
+</body>
+<script src="script.js"></script>
+</html>
+
+
+

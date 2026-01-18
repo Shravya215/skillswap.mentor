@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SkillSwap</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>SkillSwap</h1>
+  <p>Learn skills. Connect with mentors.</p>
+</header>
+<p>
+  <a href="feedback.html">Give Feedback</a>
+</p>
+
+<button onclick="toggleAboutUs()" class="about-btn" hidden>
+  About Us
+</button>
+
+<div id="aboutUsSection" class="about-box" hidden>
+  <h2>About SkillSwap</h2>
+  <p>
+    SkillSwap is a web-based mentorship platform designed to connect learners
+    with experienced mentors based on selected skills.
+  </p>
+  <p>
+    Users can explore skills, view mentor profiles, and book mentoring sessions
+    easily.
+  </p>
+</div>
+
+
+</div>
+<div id="offerSection" class="offer-section" hidden>
+  <h2>New Year / Sankranthi Offer 🎉</h2>
+  <p class="offer-highlight">
+    Enjoy a <strong>20% OFF</strong> on all mentoring sessions for one full month!
+  </p>
+  <p class="offer-tagline">
+    📚 Book sessions today to begin your month with learning!
+  </p>
+</div>
+
+
+
+
+<section class="skills-container">
+  <div class="skill-card" onclick="selectSkill('Web Development')">
+    <h2>Web Development</h2>
+    <p>HTML, CSS, JavaScript</p>
+  </div>
+
+  <div class="skill-card" onclick="selectSkill('Python')">
+    <h2>Python</h2>
+    <p>Basics to Advanced</p>
+  </div>
+
+  <div class="skill-card" onclick="selectSkill('Data Science')">
+    <h2>Data Science</h2>
+    <p>ML, Analytics</p>
+  </div>
+
+  <div class="skill-card" onclick="selectSkill('UI/UX Design')">
+    <h2>UI / UX Design</h2>
+    <p>Figma, UX Principles</p>
+  </div>
+</section>
+
+
+<script src="script.js"></script>
+<a href="feedback-wall.html">View Feedback Wall</a>
+
+</body>
+</html>
