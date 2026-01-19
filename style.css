@@ -242,3 +242,8 @@ textarea {
   text-align: center;
 }
 
+/* Mentors page background */
+.mentors-page {
+  background: url("images/mentors-bg.jpg.jpg") no-repeat center center fixed; 
+  background-size: cover;
+}
